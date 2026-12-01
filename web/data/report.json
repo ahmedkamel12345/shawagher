@@ -1,5 +1,5 @@
 {
- "started_at": "2026-11-30T16:22:53.561335+00:00",
+ "started_at": "2026-12-01T07:25:21.144088+00:00",
  "sources": [
   {
    "kind": "greenhouse",
@@ -418,43 +418,43 @@
   {
    "kind": "weworkremotely",
    "slug": "wwr",
-   "count": 100,
-   "status": "ok"
+   "count": 0,
+   "status": "ReadTimeout: HTTPSConnectionPool(host='weworkremotely.com', port=443): Read timed out. (read timeout=25)"
   },
   {
    "kind": "jooble",
    "slug": "jb-kw-all",
-   "count": 3,
+   "count": 4,
    "status": "ok"
   },
   {
    "kind": "jooble",
    "slug": "jb-kw-محاسب",
-   "count": 3,
+   "count": 4,
    "status": "ok"
   },
   {
    "kind": "jooble",
    "slug": "jb-kw-مبيعات",
-   "count": 3,
+   "count": 4,
    "status": "ok"
   },
   {
    "kind": "jooble",
    "slug": "jb-kw-خدمة عملاء",
-   "count": 3,
+   "count": 4,
    "status": "ok"
   },
   {
    "kind": "jooble",
    "slug": "jb-kw-سائق",
-   "count": 3,
+   "count": 4,
    "status": "ok"
   },
   {
    "kind": "jooble",
    "slug": "jb-kw-مهندس",
-   "count": 3,
+   "count": 4,
    "status": "ok"
   },
   {
@@ -532,37 +532,37 @@
   {
    "kind": "jooble",
    "slug": "jb-ae-all",
-   "count": 28,
+   "count": 25,
    "status": "ok"
   },
   {
    "kind": "jooble",
    "slug": "jb-ae-محاسب",
-   "count": 28,
+   "count": 25,
    "status": "ok"
   },
   {
    "kind": "jooble",
    "slug": "jb-ae-مبيعات",
-   "count": 28,
+   "count": 25,
    "status": "ok"
   },
   {
    "kind": "jooble",
    "slug": "jb-ae-خدمة عملاء",
-   "count": 28,
+   "count": 25,
    "status": "ok"
   },
   {
    "kind": "jooble",
    "slug": "jb-ae-سائق",
-   "count": 28,
+   "count": 25,
    "status": "ok"
   },
   {
    "kind": "jooble",
    "slug": "jb-ae-مهندس",
-   "count": 28,
+   "count": 25,
    "status": "ok"
   },
   {
@@ -602,8 +602,8 @@
    "status": "ok"
   }
  ],
- "raw": 1698,
- "after_geo": 685,
- "after_dedupe": 362,
- "finished_at": "2026-11-30T16:24:41.619088+00:00"
+ "raw": 1586,
+ "after_geo": 602,
+ "after_dedupe": 290,
+ "finished_at": "2026-12-01T07:27:15.104998+00:00"
 }
