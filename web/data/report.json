@@ -1,10 +1,10 @@
 {
- "started_at": "2026-12-01T07:25:21.144088+00:00",
+ "started_at": "2026-12-02T14:13:29.575363+00:00",
  "sources": [
   {
    "kind": "greenhouse",
    "slug": "careem",
-   "count": 10,
+   "count": 9,
    "status": "ok"
   },
   {
@@ -88,7 +88,7 @@
   {
    "kind": "greenhouse",
    "slug": "tamara",
-   "count": 37,
+   "count": 36,
    "status": "ok"
   },
   {
@@ -340,7 +340,7 @@
   {
    "kind": "workable",
    "slug": "robusta",
-   "count": 88,
+   "count": 89,
    "status": "ok"
   },
   {
@@ -394,7 +394,7 @@
   {
    "kind": "remotive",
    "slug": "remotive",
-   "count": 15,
+   "count": 16,
    "status": "ok"
   },
   {
@@ -418,8 +418,8 @@
   {
    "kind": "weworkremotely",
    "slug": "wwr",
-   "count": 0,
-   "status": "ReadTimeout: HTTPSConnectionPool(host='weworkremotely.com', port=443): Read timed out. (read timeout=25)"
+   "count": 100,
+   "status": "ok"
   },
   {
    "kind": "jooble",
@@ -532,37 +532,37 @@
   {
    "kind": "jooble",
    "slug": "jb-ae-all",
-   "count": 25,
+   "count": 16,
    "status": "ok"
   },
   {
    "kind": "jooble",
    "slug": "jb-ae-محاسب",
-   "count": 25,
+   "count": 16,
    "status": "ok"
   },
   {
    "kind": "jooble",
    "slug": "jb-ae-مبيعات",
-   "count": 25,
+   "count": 16,
    "status": "ok"
   },
   {
    "kind": "jooble",
    "slug": "jb-ae-خدمة عملاء",
-   "count": 25,
+   "count": 16,
    "status": "ok"
   },
   {
    "kind": "jooble",
    "slug": "jb-ae-سائق",
-   "count": 25,
+   "count": 16,
    "status": "ok"
   },
   {
    "kind": "jooble",
    "slug": "jb-ae-مهندس",
-   "count": 25,
+   "count": 16,
    "status": "ok"
   },
   {
@@ -602,8 +602,8 @@
    "status": "ok"
   }
  ],
- "raw": 1586,
- "after_geo": 602,
- "after_dedupe": 290,
- "finished_at": "2026-12-01T07:27:15.104998+00:00"
+ "raw": 1632,
+ "after_geo": 628,
+ "after_dedupe": 354,
+ "finished_at": "2026-12-02T14:15:01.904680+00:00"
 }
