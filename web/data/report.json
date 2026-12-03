@@ -1,5 +1,5 @@
 {
- "started_at": "2026-12-02T14:13:29.575363+00:00",
+ "started_at": "2026-12-03T18:32:51.657274+00:00",
  "sources": [
   {
    "kind": "greenhouse",
@@ -340,7 +340,7 @@
   {
    "kind": "workable",
    "slug": "robusta",
-   "count": 89,
+   "count": 88,
    "status": "ok"
   },
   {
@@ -394,7 +394,7 @@
   {
    "kind": "remotive",
    "slug": "remotive",
-   "count": 16,
+   "count": 15,
    "status": "ok"
   },
   {
@@ -602,8 +602,8 @@
    "status": "ok"
   }
  ],
- "raw": 1632,
- "after_geo": 628,
- "after_dedupe": 354,
- "finished_at": "2026-12-02T14:15:01.904680+00:00"
+ "raw": 1630,
+ "after_geo": 655,
+ "after_dedupe": 381,
+ "finished_at": "2026-12-03T18:34:18.997059+00:00"
 }
