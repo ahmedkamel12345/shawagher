@@ -1,5 +1,5 @@
 {
- "started_at": "2026-12-06T22:59:54.307552+00:00",
+ "started_at": "2026-12-07T16:30:10.609222+00:00",
  "sources": [
   {
    "kind": "greenhouse",
@@ -340,7 +340,7 @@
   {
    "kind": "workable",
    "slug": "robusta",
-   "count": 88,
+   "count": 87,
    "status": "ok"
   },
   {
@@ -412,7 +412,7 @@
   {
    "kind": "remoteok",
    "slug": "remoteok",
-   "count": 99,
+   "count": 100,
    "status": "ok"
   },
   {
@@ -532,37 +532,37 @@
   {
    "kind": "jooble",
    "slug": "jb-ae-all",
-   "count": 19,
+   "count": 15,
    "status": "ok"
   },
   {
    "kind": "jooble",
    "slug": "jb-ae-محاسب",
-   "count": 19,
+   "count": 15,
    "status": "ok"
   },
   {
    "kind": "jooble",
    "slug": "jb-ae-مبيعات",
-   "count": 19,
+   "count": 15,
    "status": "ok"
   },
   {
    "kind": "jooble",
    "slug": "jb-ae-خدمة عملاء",
-   "count": 19,
+   "count": 15,
    "status": "ok"
   },
   {
    "kind": "jooble",
    "slug": "jb-ae-سائق",
-   "count": 19,
+   "count": 15,
    "status": "ok"
   },
   {
    "kind": "jooble",
    "slug": "jb-ae-مهندس",
-   "count": 19,
+   "count": 15,
    "status": "ok"
   },
   {
@@ -602,8 +602,8 @@
    "status": "ok"
   }
  ],
- "raw": 1638,
- "after_geo": 634,
- "after_dedupe": 349,
- "finished_at": "2026-12-06T23:01:29.994994+00:00"
+ "raw": 1614,
+ "after_geo": 622,
+ "after_dedupe": 357,
+ "finished_at": "2026-12-07T16:31:50.394607+00:00"
 }
