@@ -1,5 +1,5 @@
 {
- "started_at": "2026-12-07T16:30:10.609222+00:00",
+ "started_at": "2026-12-08T05:29:28.711758+00:00",
  "sources": [
   {
    "kind": "greenhouse",
@@ -532,37 +532,37 @@
   {
    "kind": "jooble",
    "slug": "jb-ae-all",
-   "count": 15,
+   "count": 19,
    "status": "ok"
   },
   {
    "kind": "jooble",
    "slug": "jb-ae-محاسب",
-   "count": 15,
+   "count": 19,
    "status": "ok"
   },
   {
    "kind": "jooble",
    "slug": "jb-ae-مبيعات",
-   "count": 15,
+   "count": 19,
    "status": "ok"
   },
   {
    "kind": "jooble",
    "slug": "jb-ae-خدمة عملاء",
-   "count": 15,
+   "count": 19,
    "status": "ok"
   },
   {
    "kind": "jooble",
    "slug": "jb-ae-سائق",
-   "count": 15,
+   "count": 19,
    "status": "ok"
   },
   {
    "kind": "jooble",
    "slug": "jb-ae-مهندس",
-   "count": 15,
+   "count": 19,
    "status": "ok"
   },
   {
@@ -602,8 +602,8 @@
    "status": "ok"
   }
  ],
- "raw": 1614,
- "after_geo": 622,
- "after_dedupe": 357,
- "finished_at": "2026-12-07T16:31:50.394607+00:00"
+ "raw": 1638,
+ "after_geo": 626,
+ "after_dedupe": 339,
+ "finished_at": "2026-12-08T05:31:01.500543+00:00"
 }
