@@ -1,5 +1,5 @@
 {
- "started_at": "2026-12-09T02:12:39.622280+00:00",
+ "started_at": "2026-12-09T18:34:12.863041+00:00",
  "sources": [
   {
    "kind": "greenhouse",
@@ -88,7 +88,7 @@
   {
    "kind": "greenhouse",
    "slug": "tamara",
-   "count": 34,
+   "count": 36,
    "status": "ok"
   },
   {
@@ -394,7 +394,7 @@
   {
    "kind": "remotive",
    "slug": "remotive",
-   "count": 15,
+   "count": 13,
    "status": "ok"
   },
   {
@@ -532,37 +532,37 @@
   {
    "kind": "jooble",
    "slug": "jb-ae-all",
-   "count": 17,
+   "count": 20,
    "status": "ok"
   },
   {
    "kind": "jooble",
    "slug": "jb-ae-محاسب",
-   "count": 17,
+   "count": 20,
    "status": "ok"
   },
   {
    "kind": "jooble",
    "slug": "jb-ae-مبيعات",
-   "count": 17,
+   "count": 20,
    "status": "ok"
   },
   {
    "kind": "jooble",
    "slug": "jb-ae-خدمة عملاء",
-   "count": 17,
+   "count": 20,
    "status": "ok"
   },
   {
    "kind": "jooble",
    "slug": "jb-ae-سائق",
-   "count": 17,
+   "count": 20,
    "status": "ok"
   },
   {
    "kind": "jooble",
    "slug": "jb-ae-مهندس",
-   "count": 17,
+   "count": 20,
    "status": "ok"
   },
   {
@@ -602,8 +602,8 @@
    "status": "ok"
   }
  ],
- "raw": 1625,
- "after_geo": 624,
- "after_dedupe": 346,
- "finished_at": "2026-12-09T02:14:17.207251+00:00"
+ "raw": 1643,
+ "after_geo": 644,
+ "after_dedupe": 356,
+ "finished_at": "2026-12-09T18:35:45.869491+00:00"
 }
