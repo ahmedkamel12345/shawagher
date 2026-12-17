@@ -1,5 +1,5 @@
 {
- "started_at": "2026-12-17T11:20:01.935608+00:00",
+ "started_at": "2026-12-17T20:51:34.200099+00:00",
  "sources": [
   {
    "kind": "greenhouse",
@@ -88,7 +88,7 @@
   {
    "kind": "greenhouse",
    "slug": "tamara",
-   "count": 45,
+   "count": 44,
    "status": "ok"
   },
   {
@@ -340,8 +340,8 @@
   {
    "kind": "workable",
    "slug": "robusta",
-   "count": 87,
-   "status": "ok"
+   "count": 0,
+   "status": "HTTPError: 404 Client Error: Not Found for url: https://apply.workable.com/api/v1/widget/accounts/robusta"
   },
   {
    "kind": "workable",
@@ -496,37 +496,37 @@
   {
    "kind": "jooble",
    "slug": "jb-sa-all",
-   "count": 1,
+   "count": 2,
    "status": "ok"
   },
   {
    "kind": "jooble",
    "slug": "jb-sa-محاسب",
-   "count": 1,
+   "count": 2,
    "status": "ok"
   },
   {
    "kind": "jooble",
    "slug": "jb-sa-مبيعات",
-   "count": 1,
+   "count": 2,
    "status": "ok"
   },
   {
    "kind": "jooble",
    "slug": "jb-sa-خدمة عملاء",
-   "count": 1,
+   "count": 2,
    "status": "ok"
   },
   {
    "kind": "jooble",
    "slug": "jb-sa-سائق",
-   "count": 1,
+   "count": 2,
    "status": "ok"
   },
   {
    "kind": "jooble",
    "slug": "jb-sa-مهندس",
-   "count": 1,
+   "count": 2,
    "status": "ok"
   },
   {
@@ -602,8 +602,8 @@
    "status": "ok"
   }
  ],
- "raw": 1597,
- "after_geo": 583,
- "after_dedupe": 344,
- "finished_at": "2026-12-17T11:21:33.037578+00:00"
+ "raw": 1515,
+ "after_geo": 516,
+ "after_dedupe": 271,
+ "finished_at": "2026-12-17T20:53:08.529713+00:00"
 }
