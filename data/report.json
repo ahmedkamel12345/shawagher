@@ -1,5 +1,5 @@
 {
- "started_at": "2026-12-22T21:43:38.125735+00:00",
+ "started_at": "2026-12-23T11:55:27.749121+00:00",
  "sources": [
   {
    "kind": "greenhouse",
@@ -394,7 +394,7 @@
   {
    "kind": "remotive",
    "slug": "remotive",
-   "count": 13,
+   "count": 12,
    "status": "ok"
   },
   {
@@ -602,8 +602,8 @@
    "status": "ok"
   }
  ],
- "raw": 1513,
- "after_geo": 517,
- "after_dedupe": 276,
- "finished_at": "2026-12-22T21:45:08.773288+00:00"
+ "raw": 1512,
+ "after_geo": 518,
+ "after_dedupe": 277,
+ "finished_at": "2026-12-23T11:57:00.447502+00:00"
 }
