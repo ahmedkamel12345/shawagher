@@ -1,5 +1,5 @@
 {
- "started_at": "2026-12-29T22:31:22.322496+00:00",
+ "started_at": "2026-12-30T12:24:47.552320+00:00",
  "sources": [
   {
    "kind": "greenhouse",
@@ -88,7 +88,7 @@
   {
    "kind": "greenhouse",
    "slug": "tamara",
-   "count": 46,
+   "count": 42,
    "status": "ok"
   },
   {
@@ -602,8 +602,8 @@
    "status": "ok"
   }
  ],
- "raw": 1515,
- "after_geo": 526,
- "after_dedupe": 280,
- "finished_at": "2026-12-29T22:32:49.270173+00:00"
+ "raw": 1511,
+ "after_geo": 530,
+ "after_dedupe": 283,
+ "finished_at": "2026-12-30T12:26:17.454114+00:00"
 }
